@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff">
+  <title>Meowcraft</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="toolbar">
+      <a class="brand" id="brand" href="#completed"><span class="icon icon-cat" aria-hidden="true"></span> Meowcraft</a>
+      <div class="catalog-tabs" role="tablist" aria-label="Catalog">
+        <a href="#completed" role="tab" aria-selected="true">Completed</a>
+      </div>
+      <form id="search"><input id="query" type="search" placeholder="Search completed dramas" aria-label="Search completed dramas"><button class="icon-button" aria-label="Search"><span class="icon icon-search"></span></button></form>
+    </div>
+  </header>
+  <main>
+    <section id="library" aria-label="Completed series">
+      <p id="status" role="status">Loading completed dramas…</p>
+      <div id="catalog" class="poster-grid"></div>
+      <nav id="pages" aria-label="Catalog pages" hidden><button id="previous" class="secondary"><span class="icon icon-previous"></span> Previous</button><button id="next" class="secondary">Next <span class="icon icon-next"></span></button></nav>
+    </section>
+    <section id="watch" hidden>
+      <h1 id="title"></h1>
+      <div class="watch-layout"><div><div id="player"></div><p id="play-status" role="status"></p></div><aside><h2>Episodes</h2><div id="episodes"></div></aside></div>
+    </section>
+  </main>
+</body>
+</html>
